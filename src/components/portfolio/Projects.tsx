@@ -65,7 +65,13 @@ export function Projects() {
     <section id="projects" className="relative py-24 sm:py-32">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading eyebrow="Portfolio" title="My Featured Projects" description="A selection of things I've built while learning and growing as a developer." />
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div
+          className={
+            projects.length <= 2
+              ? "mx-auto grid max-w-4xl gap-6 md:grid-cols-2"
+              : "grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+          }
+        >
           {projects.map((project, i) => (
             <Reveal key={project.title} delay={(i % 3) * 100}>
               <ProjectCard project={project} index={i} />

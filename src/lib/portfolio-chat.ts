@@ -53,19 +53,25 @@ function formatProjectReply(project: (typeof projects)[number]): ChatReply {
     `${project.title}: ${project.description}`,
     `Technologies: ${project.tags.join(", ")}.`,
   ];
+  if (project.liveUrl) {
+    details.push(`Live project: ${project.liveUrl}`);
+  }
   if (project.githubUrl) {
     details.push(`Repository: ${project.githubUrl}`);
-  } else if (project.liveUrl) {
-    details.push(`Live link: ${project.liveUrl}`);
-  } else {
+  }
+  if (!project.liveUrl && !project.githubUrl) {
     details.push("Public links for this project are coming soon.");
   }
 
+  const action = project.liveUrl
+    ? { label: "View Live Project", href: project.liveUrl }
+    : project.githubUrl
+      ? { label: "Open GitHub Repo", href: project.githubUrl }
+      : { label: "View Projects", href: "#projects" };
+
   return {
     text: details.join("\n"),
-    action: project.githubUrl
-      ? { label: "Open GitHub Repo", href: project.githubUrl }
-      : { label: "View Projects", href: "#projects" },
+    action,
   };
 }
 

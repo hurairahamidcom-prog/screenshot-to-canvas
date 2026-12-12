@@ -17,13 +17,7 @@ import {
 } from "lucide-react";
 import profileImg from "@/assets/projects/profile.jpeg";
 import portfolioImg from "@/assets/projects/portfolio.webp";
-import dashboardImg from "@/assets/projects/dashboard.webp";
-import calculatorImg from "@/assets/projects/calculator.webp";
-import studentsImg from "@/assets/projects/students.webp";
 import todoImg from "@/assets/projects/todo.webp";
-import weatherImg from "@/assets/projects/weather.webp";
-import ecommerceImg from "@/assets/projects/ecommerce.webp";
-import authImg from "@/assets/projects/auth.webp";
 
 /* ---------- Personal info (edit here) ---------- */
 export const profile = {
@@ -69,7 +63,7 @@ export const about = {
 
 /* Factual stats only — counts come straight from the content on this site. */
 export const stats = [
-  { value: "8", label: "Projects showcased" },
+  { value: "2", label: "Projects showcased" },
   { value: "4", label: "Skill categories" },
   { value: "7", label: "Services offered" },
   { value: "BS", label: "Software Engineering" },
@@ -146,63 +140,15 @@ export const projects: Project[] = [
     description: "A responsive personal portfolio showcasing professional information, technical skills, and projects.",
     tags: ["HTML", "CSS", "JavaScript"],
     image: portfolioImg,
-    liveUrl: null,
+    liveUrl: "https://hurairahamidcom-prog-screenshot-to.vercel.app/",
     githubUrl: "https://github.com/hurairahamidcom-prog/screenshot-to-canvas",
   },
   {
-    title: "Data Analysis Dashboard",
-    description: "A dashboard that analyzes data and presents meaningful information through visualizations.",
-    tags: ["SQL", "Excel", "Data Analysis"],
-    image: dashboardImg,
-    liveUrl: null,
-    githubUrl: null,
-  },
-  {
-    title: "Calculator Application",
-    description: "An interactive calculator for performing mathematical operations.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    image: calculatorImg,
-    liveUrl: null,
-    githubUrl: null,
-  },
-  {
-    title: "Student Record Management System",
-    description: "An application for managing student information and academic records.",
-    tags: ["React", "JavaScript", "CSS"],
-    image: studentsImg,
-    liveUrl: null,
-    githubUrl: null,
-  },
-  {
-    title: "To-Do List Application",
-    description: "A task management application that allows users to add, complete, and delete tasks.",
-    tags: ["React", "JavaScript", "CSS"],
+    title: "Task Flow",
+    description: "Organize daily tasks, focus sessions, deadlines, and personal goals in one calm workspace.",
+    tags: ["React", "TypeScript", "Tailwind CSS"],
     image: todoImg,
-    liveUrl: null,
-    githubUrl: null,
-  },
-  {
-    title: "Weather Application",
-    description: "A weather application that displays weather information using a weather API.",
-    tags: ["React", "JavaScript", "API Integration"],
-    image: weatherImg,
-    liveUrl: null,
-    githubUrl: null,
-  },
-  {
-    title: "E-commerce Frontend",
-    description: "A modern online shopping interface with product cards, navigation, and shopping cart UI.",
-    tags: ["React", "CSS", "JavaScript"],
-    image: ecommerceImg,
-    liveUrl: null,
-    githubUrl: null,
-  },
-  {
-    title: "Login and Registration UI",
-    description: "A modern authentication interface with login and registration forms.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    image: authImg,
-    liveUrl: null,
-    githubUrl: null,
+    liveUrl: "https://pixel-perfect-replica-ten-roan.vercel.app/",
+    githubUrl: "https://github.com/hurairahamidcom-prog/pixel-perfect-replica",
   },
 ];

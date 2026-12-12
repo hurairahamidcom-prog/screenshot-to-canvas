@@ -23,9 +23,13 @@ describe("portfolio-chat", () => {
   });
 
   it("returns project details for specific project queries", () => {
-    const reply = answerPortfolioQuestion("Tell me about the Weather App");
-    expect(reply.text).toContain("Weather Application");
-    expect(reply.text).toContain("API Integration");
+    const taskFlowReply = answerPortfolioQuestion("Tell me about Task Flow");
+    expect(taskFlowReply.text).toContain("Task Flow");
+    expect(taskFlowReply.text).toContain("https://github.com/hurairahamidcom-prog/pixel-perfect-replica");
+
+    const portfolioReply = answerPortfolioQuestion("Tell me about Personal Portfolio Website");
+    expect(portfolioReply.text).toContain("Personal Portfolio Website");
+    expect(portfolioReply.text).toContain("https://github.com/hurairahamidcom-prog/screenshot-to-canvas");
   });
 
   it("welcomes clients and guides project inquiries to contact", () => {
